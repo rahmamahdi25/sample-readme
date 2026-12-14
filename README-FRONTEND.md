@@ -2,25 +2,6 @@
 
 This is the React frontend for Inspiration Board. The Flask API lives in the backend repo: `inspiration-board-backend`.
 
-## Problem Statement
-
-Teams, classes and friend groups like to share quick notes of encouragement, ideas and inspiration, but those notes end up scattered across chats and sticky notes. Inspiration Board gives everyone one place to do it. You create a board, other people add short cards to it, and anyone can "+1" the cards they like.
-
-This repo is everything the user sees and clicks. It calls the backend API with Axios and keeps the page in sync with the database.
-
-- **Boards:** see all boards, create a board, pick one to open, and delete it.
-- **Cards:** add short messages to the selected board, +1 the ones you like, and delete them with the X.
-- **Board images:** upload a background image for a board and remove it.
-
-**Who it's for:** classmates, teams, clubs and friends who want a simple, shared wall of positive messages.
-
-### Inputs and outputs
-
-- **Inputs:** clicks and form entries: a board title and owner, card messages, +1 clicks, X clicks, and an image file.
-- **Output 1:** a list of all boards, with the selected board highlighted.
-- **Output 2:** the selected board's cards, each with its message, +1 count and delete button.
-- **Output 3:** the selected board shown with its background image.
-
 ## MVP Feature Set
 
 1. **Boards**
