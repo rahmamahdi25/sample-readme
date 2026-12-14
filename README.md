@@ -1,14 +1,12 @@
 # Inspiration Board README.md
 
-## Problem Statement
+## SUMMARY
 
-Teams, classes and friend groups like to share quick notes of encouragement, ideas and inspiration, but those notes end up scattered across chats and sticky notes. Inspiration Board gives everyone one place to do it. You create a board, other people add short cards to it, and anyone can "+1" the cards they like.
+You create a board, other people add short cards to it, and anyone can "+1" the cards they like.
 
 - **Boards:** create a board with a title and an owner, see all boards, and pick one to open.
 - **Cards:** add short messages to a board, like a card with +1, and delete cards you no longer need.
 - **Board images:** upload a background image to make a board feel like its own space, and remove it at any time.
-
-**Who it's for:** classmates, teams, clubs and friends who want a simple, shared wall of positive messages.
 
 ### Inputs and outputs
 
