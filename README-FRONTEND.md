@@ -23,23 +23,22 @@ This is the React frontend for Inspiration Board. The Flask API lives in the bac
    - The board shows the image as its background
    - Remove the image
   
-
 ### Potential Additional Features
 
 1. **Sort cards:** a dropdown to sort by ID, alphabetically, or by number of +1s.
 2. **Search cards:** filter the selected board's cards by a search term.
 3. **Automated tests on every pull request** with GitHub Actions.
 
+   
+
 ## Draft Technology Choices
 
 - **Framework:** React (JavaScript, JSX), built with Vite
 - **API calls:** Axios, with the backend URL in an environment variable
 - **Styling:** plain CSS, one file per component
-- **Tests:** Vitest and React Testing Library
+- **Tests:** Vitest and React Testing Library (We haven't set up tests yet)
 - **CI:** GitHub Actions, tests run on every pull request
 - **Hosting:** to be decided (for example Render, Netlify or Vercel)
-
-## Additional content
 
 ### Project directory
 
@@ -216,7 +215,7 @@ Full request and response shapes are in the backend README.
 - Card form validation and errors
 - Component tests
 
-**Image upload frontend (teammate)**
+**Image upload frontend (Thias)**
 - Create the `ImageUpload` component and `imageApi.js`
 - Show the uploaded image as the board background
 
