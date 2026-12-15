@@ -2,7 +2,10 @@
 
 This is the React frontend for Inspiration Board. The Flask API lives in the backend repo: `inspiration-board-backend`.
 
-## MVP Feature Set
+# MVP Feature Set
+
+### Wireframe
+<img width="1280" height="700" alt="wireframe" src="https://github.com/user-attachments/assets/c1620d7d-0141-4620-bd7e-76b84d690292" />
 
 1. **Boards**
    - Load and show all boards when the page opens
@@ -19,6 +22,7 @@ This is the React frontend for Inspiration Board. The Flask API lives in the bac
    - `ImageUpload`: choose an image file and upload it, with a loading state while it uploads
    - The board shows the image as its background
    - Remove the image
+  
 
 ### Potential Additional Features
 
